@@ -21,7 +21,7 @@ In this document the paths and patterns will be designed , which will generate t
 The Frequency of the stages is shown in the state activity diagram. In the various stages the follow data types will be saved.
 
 
-![Statediagram](https://github.com/tjav/scriptieScript/Files/State diagram CX-flighttickets - New Page)
+![Statediagram](https://github.com/tjav/scriptieScript/blob/master/Files/State%20diagram%20CX-flighttickets%20-%20New%20Page.png)
 
 
 
